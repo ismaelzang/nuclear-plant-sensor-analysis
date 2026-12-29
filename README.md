@@ -45,4 +45,4 @@ On Databricks: import `notebooks/nuclear_plant_analysis.py` as a notebook, set `
 - Add anomaly detection on the sensor time series if timestamps are available.
 
 ## Author
-Ismaël Zang - [LinkedIn](https://www.linkedin.com/in/your-profile)
+Ismaël Zang - [LinkedIn](https://www.linkedin.com/in/ismaelzang)
